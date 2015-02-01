@@ -9,4 +9,4 @@
 **Development Notes**
 
 * [[Core Modifications|modifications-core]]
-* [[Core Modifications|modifications-theme-ltubase]]
+* [[Theme: LTU Base|modifications-theme-ltubase]]
