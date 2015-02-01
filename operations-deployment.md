@@ -1,5 +1,5 @@
-## Introduction
-Nobody puts baby in the corner.
+## OUT DATED
+This document is outdated, to be updated along with next deployment.
 
 ### Update Partner Portal Announcements
 To update the "Recent Portal Updates" section of the Partner Portal, all you have to do is add a row to this spreadsheet:
