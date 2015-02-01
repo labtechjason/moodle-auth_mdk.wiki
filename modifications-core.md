@@ -5,7 +5,7 @@ Listed below is an index  of the modifications that currently exist in both Mood
 ---
 
 #### UN-13 Set git ignores for all versioned dependencies
-Jira Reference: [UN-13 Set git ignores for all versioned dependencies](https://jira.labtechsoftware.com/browse/UN-13)
+Jira Reference: [UN-13 Set git ignores for all versioned dependencies](https://jira.labtechsoftware.com/browse/UN-13)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -16,7 +16,7 @@ Set Git ignores for all University Dependencies. This includes plugins, modifica
 ---
 
 #### UN-4   Add Matt Crowder Lumi Auth Hook
-Jira Reference: [UN-4 Add Matt Crowder Lumi Auth Hook](https://jira.labtechsoftware.com/browse/UN-4)
+Jira Reference: [UN-4 Add Matt Crowder Lumi Auth Hook](https://jira.labtechsoftware.com/browse/UN-4)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -31,7 +31,7 @@ __Requires__: ``auth module`` Lumi Auth Plugin
 ---
 
 #### UN-6   Squelch output row for empty tables
-Jira Reference: [UN-6 Squelch output row for empty tables](https://jira.labtechsoftware.com/browse/UN-6)
+Jira Reference: [UN-6 Squelch output row for empty tables](https://jira.labtechsoftware.com/browse/UN-6)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -46,7 +46,7 @@ __Used By:__ LTU Tools
 ---
 
 #### UN-7   Implement prerequisite check upon self enroll
-Jira Reference: [UN-7 Implement prerequisite check upon self enroll](https://jira.labtechsoftware.com/browse/UN-7)
+Jira Reference: [UN-7 Implement prerequisite check upon self enroll](https://jira.labtechsoftware.com/browse/UN-7)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -63,7 +63,7 @@ __Requires:__ ``local addon`` LTU TOOLS
 ---
 
 #### UN-10  Allow Managers to enroll as Student in Course
-Jira Reference: [UN-10 Allow Managers to enroll as Student in Course](https://jira.labtechsoftware.com/browse/UN-10)
+Jira Reference: [UN-10 Allow Managers to enroll as Student in Course](https://jira.labtechsoftware.com/browse/UN-10)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -78,7 +78,7 @@ __Requires:__ ``auth module`` Lumi Auth Plugin
 ---
 
 #### UN-23  Query timestamp created delay in displaying enrolled courses
-Jira Reference: [UN-23 Query timestamp created delay in displaying enrolled courses](https://jira.labtechsoftware.com/browse/UN-23)
+Jira Reference: [UN-23 Query timestamp created delay in displaying enrolled courses](https://jira.labtechsoftware.com/browse/UN-23)  
 SHA: a5c3785ed8d6a35868bc169f07e40e889087fd2e
 
 __Files Modified:__
@@ -99,7 +99,7 @@ When logging out, redirect to the Partner Portal
 ---
 
 
-#### UN-00  Add dependency library SwiftMailer
+#### UN-00  Add dependency library SwiftMailer  
 SHA: f264359e6fd9c5eaaae78f796293833de351ed45
 
 __Library Created:__
