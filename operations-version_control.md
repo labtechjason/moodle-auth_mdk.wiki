@@ -1,6 +1,3 @@
-## Introduction
-Nobody puts baby in the corners.
-
 ## Initial .gitconfig Settings
 
 
@@ -88,6 +85,8 @@ During the rebase procedure, conflicts may appear. git-status commands reports t
     git rebase --continue
 
 ## Cherry-picking a single commit
+
+
 ## Creating Patches
 
 When upgrading between major versions,  the easiest way to re-apply your local moodle changes is by generating a patch set and re-applying the core modifications over your new stable branch.  In the following example, let's assume we are currently on ``MOODLE_27_STABLE`` and we have our own local branch based on that called ``27/stable``.  Moodle has released a new stable branch, ``MOODLE_28_STABLE`` that we want to upgrade to.
@@ -129,18 +128,34 @@ If you don't get any errors, the patch can be applied cleanly. To apply the patc
 
 ---
 ## Resolving Conflicts
+
+Type stuff on keyboard, bend over, cross fingers.  
+
+
 ## Integrating WinMerge in to Git
 
 You can use WinMerge as your merge tool. Use the following commands from the Git Bash prompt to add these settings to your .gitconfig file (this only needs to be done one time):
 
 Add the lines below. Pay attention to the single quotes wrapping the path to winmerge:
+```
+[mergetool]
+    prompt = false
+    keepBackup = false
+    keepTemporaries = false
 
-    [diff]
-        tool = winmerge
-    [difftool "winmerge"]
-        cmd = "'C:/Program Files (x86)/WinMerge/WinMergeU.exe'" -e -ub -x -wl -u -maximise -dl "base" -dr "mine" \"$LOCAL\" \"$REMOTE\"
-    [difftool]
-        prompt = false
+[merge]
+    tool = winmerge
 
-Command Example:
-    git mergetool
+[mergetool "winmerge"]
+    name = WinMerge
+    trustExitCode = true
+    cmd = "/c/Program\\ Files\\ \\(x86\\)/WinMerge/WinMergeU.exe" -u -e -dl \"Local\" -dr \"Remote\" $LOCAL $REMOTE $MERGED
+
+[diff]
+    tool = winmerge
+
+[difftool "winmerge"]
+    name = WinMerge
+    trustExitCode = true
+    cmd = "/c/Program\\ Files\\ \\(x86\\)/WinMerge/WinMergeU.exe" -u -e $LOCAL $REMOTE
+```
