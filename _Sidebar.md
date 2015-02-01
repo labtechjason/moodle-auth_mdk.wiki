@@ -6,7 +6,7 @@
 * [[Deployment|operations-deployment]]
     * [[Mamoru Deployment Script|operations-deployment_mamoru]]
 * [[Version Control|operations-version_control]]
-* [[Environment Requirements|operations-devops-environment_requirements]]
+* [[University Environment|operations-devops-university_environment]]
 
 **Development Notes**
 
