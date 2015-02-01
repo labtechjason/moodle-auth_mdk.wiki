@@ -1,7 +1,4 @@
 # Theme: LabTech University Base
-Nobody puts baby in the corners.
-
-
 
 ## General Information
 
